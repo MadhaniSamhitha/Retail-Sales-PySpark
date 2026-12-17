@@ -1,0 +1,3 @@
+Total Revenue: 184009303
+Total Orders: 5000
+Total Customers: 992
